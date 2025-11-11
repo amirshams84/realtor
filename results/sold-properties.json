@@ -1,0 +1,67 @@
+{
+  "scrapedAt": "2025-11-08T15:28:43.051Z",
+  "profileUrl": "https://www.zillow.com/profile/Realtor%20Haider%20Abbas",
+  "totalProperties": 5,
+  "properties": [
+    {
+      "image": "https://photos.zillowstatic.com/fp/920331faf1d5b7a98ecf1bd9eb0fa8f8-cc_ft_960.jpg",
+      "price": "$930,000",
+      "address": "8605 Randell Ridge Rd, Frederick, MD, 21704",
+      "bedrooms": "6",
+      "bathrooms": "6",
+      "squareFootage": "6119",
+      "link": "https://www.zillow.com/homedetails/8605-Randell-Ridge-Rd-Frederick-MD-21704/337339616_zpid/",
+      "soldDate": "10/31/2025",
+      "closingPrice": "$930,000",
+      "represented": "Seller"
+    },
+    {
+      "image": "https://photos.zillowstatic.com/fp/e3c7096732c27673cf2da2509340c488-cc_ft_960.jpg",
+      "price": "$465,000",
+      "address": "110 Middle Point Ct, Gaithersburg, MD, 20877",
+      "bedrooms": "3",
+      "bathrooms": "4",
+      "squareFootage": "1554",
+      "link": "https://www.zillow.com/homedetails/110-Middle-Point-Ct-Gaithersburg-MD-20877/37231324_zpid/",
+      "soldDate": "9/29/2025",
+      "closingPrice": "$465,000",
+      "represented": "Seller"
+    },
+    {
+      "image": "https://photos.zillowstatic.com/fp/bd226093f20a4f0f5cd4030984740556-cc_ft_960.jpg",
+      "price": "$449,000",
+      "address": "1407 Willow Oak Dr, Frederick, MD, 21701",
+      "bedrooms": "4",
+      "bathrooms": "3",
+      "squareFootage": "2414",
+      "link": "https://www.zillow.com/homedetails/1407-Willow-Oak-Dr-Frederick-MD-21701/36854499_zpid/",
+      "soldDate": "7/31/2025",
+      "closingPrice": "$449,000",
+      "represented": "Buyer"
+    },
+    {
+      "image": "https://photos.zillowstatic.com/fp/7b09e4cdefc1db6fbea4d7eb2e054204-cc_ft_960.jpg",
+      "price": "$260,000",
+      "address": "211 N Maple Ave, Brunswick, MD, 21716",
+      "bedrooms": "2",
+      "bathrooms": "1",
+      "squareFootage": "1206",
+      "link": "https://www.zillow.com/homedetails/211-N-Maple-Ave-Brunswick-MD-21716/36863929_zpid/",
+      "soldDate": "7/9/2025",
+      "closingPrice": "$260,000",
+      "represented": "Seller"
+    },
+    {
+      "image": "https://photos.zillowstatic.com/fp/6f6ddac78cbeab2770f9be1b84534a94-cc_ft_960.jpg",
+      "price": "$442,000",
+      "address": "10732 Lamoka Ln, New Market, MD, 21774",
+      "bedrooms": "3",
+      "bathrooms": "3",
+      "squareFootage": "1680",
+      "link": "https://www.zillow.com/homedetails/10732-Lamoka-Ln-New-Market-MD-21774/337339055_zpid/",
+      "soldDate": "7/7/2025",
+      "closingPrice": "$442,000",
+      "represented": "Buyer"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+Zillow Profile Scrape Results
+Profile: https://www.zillow.com/profile/Realtor%20Haider%20Abbas
+Scraped: 11/8/2025, 10:28:43 AM
+Total Properties: 5
+
+================================================================================
+
+Property #1
+----------------------------------------
+Address: 8605 Randell Ridge Rd, Frederick, MD, 21704
+Price: $930,000
+Closing Price: $930,000
+Sold Date: 10/31/2025
+Represented: Seller
+Bedrooms: 6
+Bathrooms: 6
+Square Footage: 6119
+Image: https://photos.zillowstatic.com/fp/920331faf1d5b7a98ecf1bd9eb0fa8f8-cc_ft_960.jpg
+Link: https://www.zillow.com/homedetails/8605-Randell-Ridge-Rd-Frederick-MD-21704/337339616_zpid/
+
+Property #2
+----------------------------------------
+Address: 110 Middle Point Ct, Gaithersburg, MD, 20877
+Price: $465,000
+Closing Price: $465,000
+Sold Date: 9/29/2025
+Represented: Seller
+Bedrooms: 3
+Bathrooms: 4
+Square Footage: 1554
+Image: https://photos.zillowstatic.com/fp/e3c7096732c27673cf2da2509340c488-cc_ft_960.jpg
+Link: https://www.zillow.com/homedetails/110-Middle-Point-Ct-Gaithersburg-MD-20877/37231324_zpid/
+
+Property #3
+----------------------------------------
+Address: 1407 Willow Oak Dr, Frederick, MD, 21701
+Price: $449,000
+Closing Price: $449,000
+Sold Date: 7/31/2025
+Represented: Buyer
+Bedrooms: 4
+Bathrooms: 3
+Square Footage: 2414
+Image: https://photos.zillowstatic.com/fp/bd226093f20a4f0f5cd4030984740556-cc_ft_960.jpg
+Link: https://www.zillow.com/homedetails/1407-Willow-Oak-Dr-Frederick-MD-21701/36854499_zpid/
+
+Property #4
+----------------------------------------
+Address: 211 N Maple Ave, Brunswick, MD, 21716
+Price: $260,000
+Closing Price: $260,000
+Sold Date: 7/9/2025
+Represented: Seller
+Bedrooms: 2
+Bathrooms: 1
+Square Footage: 1206
+Image: https://photos.zillowstatic.com/fp/7b09e4cdefc1db6fbea4d7eb2e054204-cc_ft_960.jpg
+Link: https://www.zillow.com/homedetails/211-N-Maple-Ave-Brunswick-MD-21716/36863929_zpid/
+
+Property #5
+----------------------------------------
+Address: 10732 Lamoka Ln, New Market, MD, 21774
+Price: $442,000
+Closing Price: $442,000
+Sold Date: 7/7/2025
+Represented: Buyer
+Bedrooms: 3
+Bathrooms: 3
+Square Footage: 1680
+Image: https://photos.zillowstatic.com/fp/6f6ddac78cbeab2770f9be1b84534a94-cc_ft_960.jpg
+Link: https://www.zillow.com/homedetails/10732-Lamoka-Ln-New-Market-MD-21774/337339055_zpid/
+
